@@ -1,27 +1,40 @@
-<img src="assets/icon.png" align="right" width="80" height="80" alt="Mi Camera">
+# MiCamera-evergo
 
-# Mi Camera for evergo
+Xiaomi Camera **4.5.003090.0** from HyperOS 1 for AOSP ROMs on the Redmi Note 11T 5G (`evergo`).
 
-Unofficial standalone port of Xiaomi Camera 4.5.003090.0 for the **Redmi Note 11T 5G** (`evergo`).
+The APK installs alongside Aperture without root. It adds four filters to the rear camera and an optional Redmi Note 11T 5G watermark.
 
-[**Download APK**](https://github.com/parthibanxd/MiCamera-evergo/releases/latest/download/MiCamera-Evergo-Adaptive.apk) · [SHA-256](https://github.com/parthibanxd/MiCamera-evergo/releases/latest/download/MiCamera-Evergo-Adaptive.apk.sha256) · [Release notes](https://github.com/parthibanxd/MiCamera-evergo/releases)
+![Filter comparison on an illustrated scene, with the optional device watermark below](assets/profiles.png)
 
-## Installation
+## Install
 
-Open the APK on your phone and follow the Android installer prompts. No root access or ROM flash is required.
+1. [Download the APK](https://github.com/parthibanxd/MiCamera-evergo/releases/latest/download/MiCamera-Evergo-Adaptive.apk) and open it on your phone.
+2. Tap **Install**, then open Mi Camera and allow camera access.
 
-Mi Camera installs alongside Aperture. If your ROM already includes `com.android.camera` signed with a different key, Android will block installation.
+If your ROM ships `com.android.camera` with a different signing key, Android will block the install.
 
-## Filters
+[Release notes and SHA-256 checksum](https://github.com/parthibanxd/MiCamera-evergo/releases/latest)
 
-In rear **Photo** mode, open **Beautify → Filters** to select Authentic, Vibrant, Mono or Noir. Select **Normal** to reset.
+## Filters and watermark
 
-## Compatibility
+- **Filters** — In rear **Photo** mode, open **Beautify → Filters**. Choose Authentic, Vibrant, Mono or Noir. Select **Normal** to reset.
+- **Watermark** — In **Settings → Watermark**, enable **Device watermark** and set the custom text to `EVERGO FRAME`.
 
-Testing on **ZeroOne OS (Android 17)** covered live previews only. Photo saving, video recording and audio remain unverified.
+## Tested on
 
-Electronic video stabilization, Xiaomi parallel processing and separate portrait depth output are disabled.
+Redmi Note 11T 5G (`evergo`), ZeroOne OS, Android 17.
 
----
+| Mode | Verified in live preview |
+| --- | --- |
+| Photo | Front camera, rear 0.6×, 1× and 2×, all four filters |
+| Portrait, Night and Pro | Rear camera |
+| Video | Front camera and rear 1080p |
 
-Based on the [everpal HyperOS camera port](https://github.com/miuicamera-everpal/vendor_xiaomi_miuicamera-everpal/tree/bbc8a58358d038ab44a8e376a22bcc6e58961641).
+## Known limitations
+
+- Electronic video stabilization, Xiaomi’s parallel processing and the separate portrait depth stream are disabled.
+- Saved photos, video with audio, portrait blur and the watermark are unverified.
+
+## Credits
+
+Based on the [everpal MiuiCamera port](https://github.com/miuicamera-everpal/vendor_xiaomi_miuicamera-everpal/tree/bbc8a58358d038ab44a8e376a22bcc6e58961641).
