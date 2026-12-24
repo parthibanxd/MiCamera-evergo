@@ -30,7 +30,6 @@ Redmi Note 11T 5G (`evergo`), ZeroOne OS, Android 17.
 ## Known limitations
 
 - Electronic video stabilization, Xiaomi’s parallel processing and the separate portrait depth stream are disabled.
-- Saved photos, video with audio and portrait blur are unverified.
 
 ## Credits
 
