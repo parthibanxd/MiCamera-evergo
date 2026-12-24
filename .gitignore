@@ -1,0 +1,11 @@
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+*.pk8
+*.p12
+*.pem
+*.key
+*.log
+.env*
