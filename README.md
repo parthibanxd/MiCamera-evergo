@@ -2,9 +2,7 @@
 
 Xiaomi Camera **4.5.003090.0** from HyperOS 1 for AOSP ROMs on the Redmi Note 11T 5G (`evergo`).
 
-The APK installs alongside Aperture without root. It adds four filters to the rear camera and an optional Redmi Note 11T 5G watermark.
-
-![Filter comparison on an illustrated scene, with the optional device watermark below](assets/profiles.png)
+The APK installs alongside Aperture without root. It adds four filters to the rear camera.
 
 ## Install
 
@@ -15,10 +13,9 @@ If your ROM ships `com.android.camera` with a different signing key, Android wil
 
 [Release notes and SHA-256 checksum](https://github.com/parthibanxd/MiCamera-evergo/releases/latest)
 
-## Filters and watermark
+## Filters
 
-- **Filters** — In rear **Photo** mode, open **Beautify → Filters**. Choose Authentic, Vibrant, Mono or Noir. Select **Normal** to reset.
-- **Watermark** — In **Settings → Watermark**, enable **Device watermark** and set the custom text to `EVERGO FRAME`.
+In rear **Photo** mode, open **Beautify → Filters**. Choose Authentic, Vibrant, Mono or Noir. Select **Normal** to reset.
 
 ## Tested on
 
@@ -33,7 +30,7 @@ Redmi Note 11T 5G (`evergo`), ZeroOne OS, Android 17.
 ## Known limitations
 
 - Electronic video stabilization, Xiaomi’s parallel processing and the separate portrait depth stream are disabled.
-- Saved photos, video with audio, portrait blur and the watermark are unverified.
+- Saved photos, video with audio and portrait blur are unverified.
 
 ## Credits
 
